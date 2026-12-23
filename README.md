@@ -9,6 +9,20 @@ Demo interactiva de reserva de butacas de cine en 3D.
 - El cliente reserva a su nombre y gestiona sus reservas.
 - El administrador no reserva: ve el plano y la lista de reservas por sala y sesión, libera reservas y cambia película por sala, horas y precios.
 
+## Tecnología
+
+- **HTML5, CSS3 y JavaScript vanilla** en un único `index.html`
+  autocontenido, sin frameworks.
+- **Three.js / WebGL**: sala de cine 3D con butacas en grada, pantalla
+  iluminada y cámara que vuela hasta la butaca elegida para mostrar la
+  vista desde ese asiento. Render bajo demanda para que vaya fluido en
+  móvil y escritorio.
+- **localStorage**: en la demo guarda cuentas, reservas, precios, horas y
+  películas en el navegador de cada persona.
+- **GitHub Pages**: alojamiento estático de la página.
+- **Supabase (PostgreSQL)**, pendiente: base de datos online gratuita para
+  cuentas y reservas compartidas de verdad entre todos los visitantes.
+
 ## Uso
 
 Abre `index.html` en el navegador. En esta versión demo, las cuentas, reservas y cambios se guardan en el navegador de cada persona.
